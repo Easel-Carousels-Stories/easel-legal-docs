@@ -31,7 +31,7 @@ in the same release, and the footer links in
   order.
 - Update the "Stand" / "Last updated" date in both files of a document when
   its content changes.
-- **The terms of use carry a version number** ("Version 1" next to the date).
+- **The terms of use carry a version number** ("Version 2" next to the date).
   The app will ask every user to agree to the terms before they use it, and
   a `TermsOfUse.version` in the app repo will mirror this number. A change
   that affects users' rights or duties bumps the version in both files and in
@@ -69,3 +69,47 @@ in the same release, and the footer links in
 - This repo has only `main`, and a push publishes: push only an approved
   change. Commits use the app repo's bracket tags (`[+]`, `[-]`, `[*]`,
   `[#]`), one line, no trailers.
+
+## The Light Table
+
+The Light Table, Easel's community gallery (from the app's 1.1), is covered
+by:
+
+- the terms of use, §§ 6–9: publishing and nicknames, rights in published
+  content, the rules and zero tolerance, and reporting, blocking and
+  moderation. They raised the terms to Version 2, so the app asks every user
+  to agree again;
+- the privacy policy's "Light Table" section, the notice item under "Contact
+  and Inquiry Management", and Apple (CloudKit) under the third-party
+  providers;
+- the Impressum's point of contact under the Digital Services Act.
+
+Keep them true to the app's design (`docs/LIGHT_TABLE.md` in the private app
+repo), its privacy manifest and its App Privacy label. In particular, the
+reasons a blueprint can be reported, rejected or removed for match the rules
+in terms § 8, and the retention periods in the privacy policy (six months for
+reports, notices and rejected or removed records; exclusions while they last)
+match what the moderator's tools delete.
+
+**The Digital Services Act** (Regulation (EU) 2022/2065). The Light Table
+stores what users provide and shows it to the public: a hosting service and
+an online platform (Art. 3(g)(iii) and 3(i)). Easel is a micro-enterprise
+(Art. 19; Recommendation 2003/361/EC: fewer than 10 people and at most
+€2 million a year), so these duties apply:
+
+| Article | Duty | Where |
+|---|---|---|
+| 11, 12 | Points of contact for authorities and users | Impressum |
+| 14 | Terms that describe the content rules, moderation and measures | Terms §§ 6–9 |
+| 16 | Notice and action, open to anyone, by email | Terms § 9(2); privacy policy, "Contact and Inquiry Management" |
+| 17 | A statement of reasons for every rejection, removal and exclusion | Terms § 9(5); shown in the app |
+| 18 | Telling the authorities about suspected crimes that threaten life or safety | Terms § 9(3) |
+
+A micro-enterprise is exempt from the transparency reports (Art. 15(2)) and
+from Arts. 20–28 except 24(3): internal complaint handling, out-of-court
+dispute settlement, trusted flaggers, measures against misuse, publishing
+user numbers and sending statements of reasons to the Commission's database,
+dark patterns, advertising, recommender systems and the protection of minors.
+Art. 24(3) still applies: user numbers when the Bundesnetzagentur (Germany's
+Digital Services Coordinator) or the Commission asks. If Easel ever stops
+being a micro or small enterprise, the exempt duties apply.
